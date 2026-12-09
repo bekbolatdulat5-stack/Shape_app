@@ -1,4 +1,4 @@
-
+﻿
 using System;
 using System.Drawing;
 using System.Windows.Forms;
@@ -8,7 +8,7 @@ namespace Shape_app
 {
     public partial class Form1 : Form
     {
-        // ????? ????? ????? ??????????
+        // Зурах төлөв болон хувьсагчид
         private bool isDrawing = false;
         private Point currentPoint;
         private Pen drawingPen;
@@ -19,7 +19,7 @@ namespace Shape_app
         {
             InitializeComponent();
 
-            // ??????? ????? ????????
+            // Үзэгний анхны тохиргоо
             drawingPen = new Pen(Color.Black, 3);
             drawingPen.StartCap =
                 System.Drawing.Drawing2D.LineCap.Round;
@@ -28,38 +28,38 @@ namespace Shape_app
 
             this.DoubleBuffered = true;
 
-            // ??????? ??????????? ??????
+            // Хулганы үйлдлүүдийг холбох
             this.MouseDown += Form1_MouseDown;
             this.MouseMove += Form1_MouseMove;
             this.MouseUp += Form1_MouseUp;
             this.Paint += Form1_Paint;
 
-            // ??????? ???????? ??????????
+            // Үзэгний өргөнийг тохируулах
             numericUpDown1.Minimum = 1;
             numericUpDown1.Maximum = 30;
             numericUpDown1.Value = 3;
             numericUpDown1.ValueChanged +=
                 numericUpDown1_ValueChanged;
 
-            // ???????? ?????? ????????
-            button1.Text = "????????";
+            // Цэвэрлэх товчны тохиргоо
+            button1.Text = "Цэвэрлэх";
             button1.Click += button1_Click;
 
-            // ???? ?????? ???
+            // Өнгө сонгох цэс
             colorDialog1.Color = Color.Black;
 
-            // ComboBox ??????????
-            comboBox1.Items.Add("???");
-            comboBox1.Items.Add("?????");
-            comboBox1.Items.Add("??????");
-            comboBox1.Items.Add("??????");
+            // ComboBox сонголтууд
+            comboBox1.Items.Add("Хар");
+            comboBox1.Items.Add("Улаан");
+            comboBox1.Items.Add("Цэнхэр");
+            comboBox1.Items.Add("Ногоон");
             comboBox1.SelectedIndex = 0;
 
             comboBox1.SelectedIndexChanged +=
                 comboBox1_SelectedIndexChanged;
         }
 
-        // ??????? ?????????? ???
+        // Програм ачаалагдах үед
         private void Form1_Load(object sender, EventArgs e)
         {
             drawingBitmap = new Bitmap(
@@ -70,7 +70,7 @@ namespace Shape_app
             bmpGraphics.Clear(Color.White);
         }
 
-        // ?????? ??????? ????????? ????????
+        // Зурсан зургийг дэлгэцэнд харуулах
         private void Form1_Paint(object sender, PaintEventArgs e)
         {
             if (drawingBitmap != null)
@@ -79,7 +79,7 @@ namespace Shape_app
             }
         }
 
-        // ??????? ???? ???? ???????
+        // Хулганы зүүн товч дарахад
         private void Form1_MouseDown(object sender, MouseEventArgs e)
         {
             if (e.Button == MouseButtons.Left)
@@ -89,7 +89,7 @@ namespace Shape_app
             }
         }
 
-        // ??????? ?????????? ?????
+        // Хулгана хөдөлгөхөд зурах
         private void Form1_MouseMove(object sender, MouseEventArgs e)
         {
             if (isDrawing && bmpGraphics != null)
@@ -102,7 +102,7 @@ namespace Shape_app
             }
         }
 
-        // ??????? ??????? ???????
+        // Хулганы товчийг тавихад
         private void Form1_MouseUp(object sender, MouseEventArgs e)
         {
             if (e.Button == MouseButtons.Left)
@@ -111,14 +111,14 @@ namespace Shape_app
             }
         }
 
-        // ??????? ???????? ???????
+        // Үзэгний өргөнийг өөрчлөх
         private void numericUpDown1_ValueChanged(
             object sender, EventArgs e)
         {
             drawingPen.Width = (float)numericUpDown1.Value;
         }
 
-        // ???? ??????
+        // Өнгө сонгох
         private void comboBox1_SelectedIndexChanged(
             object sender, EventArgs e)
         {
@@ -142,7 +142,7 @@ namespace Shape_app
             }
         }
 
-        // ??????? ????????
+        // Зургийг цэвэрлэх
         private void button1_Click(object sender, EventArgs e)
         {
             if (bmpGraphics != null)
@@ -152,7 +152,7 @@ namespace Shape_app
             }
         }
 
-        // ?????????? ????????
+        // Нөөцүүдийг чөлөөлөх
         protected override void OnFormClosed(FormClosedEventArgs e)
         {
             bmpGraphics?.Dispose();
