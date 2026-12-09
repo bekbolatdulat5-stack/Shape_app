@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37806.7 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shape_app", "Shape_app\Shape_app.csproj", "{B49B1A0C-965D-4D2E-9D3B-C3D1F1766206}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B49B1A0C-965D-4D2E-9D3B-C3D1F1766206}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B49B1A0C-965D-4D2E-9D3B-C3D1F1766206}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B49B1A0C-965D-4D2E-9D3B-C3D1F1766206}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B49B1A0C-965D-4D2E-9D3B-C3D1F1766206}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D220E59F-B278-4AC3-B54B-D229EA86230D}
+	EndGlobalSection
+EndGlobal
